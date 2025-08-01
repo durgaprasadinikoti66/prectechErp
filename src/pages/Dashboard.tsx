@@ -10,7 +10,7 @@ import { Table, TableHeader, TableBody, TableRow, TableCell } from "../component
 import { Button } from "../components/ui/Button"
 import { DollarSign, Users, Package, ShoppingCart, Plus, Filter, Download } from "lucide-react"
 
-export const Dashboard: React.FC = () => {
+const Dashboard: React.FC = () => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
 
   const stats = [
@@ -130,3 +130,5 @@ export const Dashboard: React.FC = () => {
     </div>
   )
 }
+
+export default Dashboard
